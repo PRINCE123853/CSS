@@ -1,0 +1,136 @@
+/* flexible box */
+
+.container {
+    background-color: beige;
+    border: solid black 3px;
+    margin: 2px;
+    padding: 2px;
+    display: flex;
+    /*ye karne ke baad hi haam layout form me aayenge*/
+    /*by default*/
+    /*IS CONDITION ME SQUES KAR JAYEGA , SARA SIKUR JAYEGA SCREEN CHHOTA KARNE PAR*/
+
+    flex-direction: row;
+    /* flex-direction: column; */
+    /* flex-direction: column-reverse; */
+    /* flex-direction: row-reverse; */
+    /* flex-wrap: wrap; */
+    /*JAB TAKE SPACE AVAILAVAL HAI TAB TAK VO APNA WIDTH MAINTAIN RAKHEGA  */
+    /*ISME NEXT LINE LEGA SMALL SCREEN PAR*/
+    /* flex-wrap: nowrap; */
+    /* flex-wrap: wrap-reverse; */
+
+    /* flex-wrap: nowrap; */
+    height: 1000px;
+
+
+    /*this works according your main axix br defauly it is horizontal agar mai axis column me hoga to sara kam column me hoga*/
+    /* justify-content: center;   */
+    justify-content: start;
+    /* justify-content: end; */
+
+    /* justify-content: space-between; */
+    /*pahla aur last bala boundary par chipka hota hai*/
+    /* justify-content: space-around; */
+    /*sare dabba ke aage pichhi equal space lega dono taraf*/
+    /* justify-content: space-evenly; */
+    /* equal space btw all also for rirst and last*/
+
+
+
+    /* align item > works on cross axis and by default cross axis is vertical axis */
+    /* align-items: center; */
+    /* align-items: start; */
+    /* align-items: baseline; */
+    /* align-items: end;align-items: self-end; */
+    /* align-items: stretch;*/
+    /*if you dont maintaion by default this is strrech*/
+
+
+    /* this is very very very important things */
+    /* justify-content: center;  
+   align-items: center; */
+
+
+    /* flex-wrap: wrap; */
+    /* justify-content: start; */
+    align-items: start;
+    /*agar yaad aaye to dekhna > isis ke karn box alutomatical chhota space liya tha(without height width diye*/
+    /* ye thino lagane ke baad agar ham  screen small karte hai to box niche jata hai but extra space leta hai bich me  agar hame vo maintain karna ho to niche bala kaam karte hai */
+
+
+    /* KAAM UPAR VALE ALIGN KI TARAH HI HAI BUT UPAR BALA ALIGN BHI SAHI HAI BUT VO LAGANE SE SMALL SCREE NE NICHE EXTAR GAP DETA HAI . ISILIYE YE AAYA */
+    /* align-content: start; */
+    /*ab scree chhota hone par space nhi lenge niche me faltu*/
+    /* align-content: end; */
+    /* align-content: center; */
+
+
+    /* FOR SRINK AND GROW */
+    /* flex-wrap: nowrap; */
+
+
+}
+
+.box {
+    /* height: 200px; */
+    /*if you dont maintaion by default this is strrech */
+    /* but agar wrap me rahega to height width hatane par strech nhi hoga */
+    /* width: 200px; */
+    border: solid red 3px;
+    margin: 2px;
+    padding: 2px;
+
+}
+
+#box1 {
+    background-color: aqua;
+    /* order: 5; */
+    /* ORDER IN INCREASING ORDER */
+
+    /*flex-shrink: 2;*/
+    /*2X W.R.T ALL*/
+    /* flex-grow:1; */
+
+
+    /*flex-basis: 400px;*/
+    /*you can set diamention from this you can also use height weight*/
+
+    /*flex: 3 4 500px;*/
+    /*grow shrink basis short notation*/
+
+    /* align-items: start; */
+
+
+    /* works along cross axis */
+    align-self: center;
+    /*agar ye sab proprety lagaya to bhi box automatical content ke according space le lega kyuki use kahi jane ke liye vaisa banna hi hoga*/
+    align-self: flex-end;
+    align-self: flex-start;
+}
+
+#box2 {
+    background-color: aquamarine;
+    /* order: 3; */
+
+    /* flex-grow: 2; */
+    align-self: baseline;
+}
+
+#box3 {
+    background-color: rgb(207, 130, 130);
+    /* order: 6; */
+
+    /* flex-grow:1; */
+
+
+}
+
+#box4 {
+    background-color: rgb(84, 84, 233);
+    /* order: -1; */
+
+    /* flex-grow:1; */
+    /* note flex grow karne se first of all pura space le lena width wise then ye work karega */
+
+}

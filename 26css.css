@@ -1,0 +1,68 @@
+/* css 3D transform */
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100%;
+}
+.container{
+    background-color: red;
+    padding: 5rem;
+    display: grid;
+       gap: 2rem;
+    grid-template-columns: repeat(3, 1fr)
+
+ 
+}
+.item{
+    padding: 2rem;
+    height: 150px;
+    width: 150px;
+    background-color: blue;
+    border: black solid 2px;
+}
+
+/* if i am giving -ve sign to any then opposite direction rotation will happens */
+#RotateX:hover{
+    transform: rotateX(45deg);
+}
+#RotateY:hover{
+    transform: rotateY(45deg);
+}
+#RotateZ:hover{
+    transform: rotateZ(45deg);
+}
+
+
+#TranslateX:hover{
+    transform: TranslateX(100px);
+}
+#TranslateY:hover{
+     transform:  TranslateY(100px);
+}
+#TranslateZ:hover{
+     transform: perspective(300px) TranslateZ(100px);/*persp means haam kitn dur se dekh eahe hai*/
+}
+#scaleX:hover{
+    transform: scaleX(1.5);
+}
+#scaleY:hover{
+    transform: scaleY(1.5);
+}
+ 
+#scaleZ:hover{
+    transform: perspective(300px) scaleZ(5) rotateY(30deg)
+}
+
+
+
+/* skew */
+/* #scaleY:hover{
+    transform: skewX(30deg);
+} */
+

@@ -1,0 +1,36 @@
+/* the great colapse */
+/* because overflow */
+
+.box{
+    border: solid black 3px;
+    overflow: auto; 
+    /* auto karne se automatically apne apna structure perfect gain kar leta hai */
+     
+}
+.item{
+    height: 200px;
+    width: 300px;
+    margin: 2px;
+    background-color: aqua;
+    border: solid black 2px;
+    float: left;
+}
+
+#item1{
+    margin: 10px;
+    height: 400px;
+   
+}
+#item2{
+    height: 600px;
+    margin-left: 200px;
+}
+#item3{
+    margin-left: 358px;
+    
+    height: 500px;
+   
+   
+}
+
+/* *remember that maximum use this for image (i not tried for text) float bagera maxi photos ke liye use kiya jata hai */

@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    background-color: rgb(251, 63, 0);
+    text-align: center;
+    font-size: 40px;
+    font-style: normal;
+    margin-top: 5px;
+}
+
+#spanA {
+    background-color: rgba(135, 26, 26, 0.471);
+    color: blue;
+    border: solid rgb(252, 45, 76) 2px;
+    border-radius: 5px;
+    width: 350px;
+    display: inline-block;
+    margin-right: 10px;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+
+.spanB {
+    background-color: rgba(0, 255, 255, 0.471);
+    color: blue;
+    border: solid rgb(252, 45, 76) 2px;
+    border-radius: 5px;
+    width: 350px;
+    display: inline-block;
+    margin-right: 10px;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+
+#spanC {
+    background-color: rgba(26, 255, 0, 0.471);
+    color: blue;
+    border: solid rgb(252, 45, 45) 2px;
+    border-radius: 5px;
+    width: 350px;
+    display: inline-block;
+    margin-right: 10px;
+    margin-left: 100px;
+    margin-top: 20px;
+
+}
+
+h2 {
+    text-align: center;
+    background-color: rgb(228, 84, 45);
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+#head {
+    background-color: rgb(199, 164, 185);
+    color: rgb(204, 2, 2);
+    margin-top: 20px;
+    margin-bottom: 2px;
+    border-bottom: red 3px solid;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+p {
+    background-color: rgba(56, 232, 224, 0.771);
+    color: blue;
+    margin-left: 10px;
+    margin-right: 10px;
+
+}
+
+#heads {
+    margin-top: 20px;
+    margin-bottom: 2px;
+    background-color: rgb(168, 115, 115);
+    border-bottom: red 3px solid;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+footer {
+    background-color: rgb(236, 66, 19);
+    font-size: 25px;
+    font-weight: 10px;
+    text-align: end;
+}
+
+/* according to this level knowledge inpoetant to remember that if you are using span for making rectangular continuous then problem comes in equality in height mainly at upper level */
+/* inline block > then span want to acihve the the size from base   */
+/* then level aill change for every */
+/* if your content is approx same words then you can use no problem  OTHERWISE NOT */
+/* EVERYTHING YOU CAN CHANGE BUT NOT NUMBER OF WORD */
+/* IF YOU WANT ADJUST THEN YOU CAN CHANGE THE TO SMALLER WHICH IS WORTH */
+
+/* PADDING SAME NUMBER OF WORD SAME MARGIN SAME means totally worth it */

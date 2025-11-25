@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BSEFCL Applicant Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>BSEFCL APPLICANT PORTAL</h1>
+    <div class="nav-buttons">
+      <button>Home</button>
+      <button>Account Summary</button>
+      <button>Track Loan Status</button>
+      <button>Disbursement Details</button>
+      <button>Repayment Status</button>
+      <button>Notification <span class="bell">🔔</span></button>
+      <button>FAQ</button>
+      <button>Guideline</button>
+      <!-- we can add more (prince) -->
+    </div>
+  </header>
+
+  <div class="welcome-logout">
+    <span><strong>Welcome</strong> &nbsp;&nbsp; <span class="username">PRINCE KUMAR</span></span>
+    <a href="#" class="logout">Log out</a>
+  </div>
+
+  <main>
+    <p class="status"><strong>Current Status Of Loan Application :</strong> <span class="highlight">Initiate Payment - Pending At AMS</span></p>
+
+    <h2>Application Status Abbreviation</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>S/N</th>
+          <th>Application Stage</th>
+          <th>Stage Meaning</th>
+          <th>Whom to Contact</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>New Apps</td><td>New Application received post DPO Approval (District DRCC)</td><td>DRCC</td></tr>
+        <tr><td>2</td><td>Data Check</td><td>New Application at Initial verification (District DRCC)</td><td>DRCC</td></tr>
+        <tr><td>3</td><td>L1 – Approval</td><td>Application pending at DRCC Manager Approval (District DRCC)</td><td>DRCC</td></tr>
+        <tr><td>4</td><td>L2 – Approval</td><td>Application pending for Sanctioning (HQ)</td><td>HQ</td></tr>
+        <tr><td>5</td><td>Offering</td><td>Application Pending for Agreement (District DRCC)</td><td>DRCC</td></tr>
+        <tr><td>6</td><td>Payment Maker</td><td>Application pending at First Level Payment Verification (HQ)</td><td>HQ</td></tr>
+        <tr><td>7</td><td>Payment Checker</td><td>Application pending for Payment Authorization (HQ)</td><td>HQ</td></tr>
+        <tr><td>8</td><td>Disbursement Bank Clearance</td><td>Application pending for Payment file generation (HQ)</td><td>HQ</td></tr>
+        <tr><td>9</td><td>Disbursement Bank Clearance</td><td>Application sent to bank for Payment. (HQ)</td><td>HQ</td></tr>
+        <tr><td>10</td><td>Cheque Handover</td><td>Payment Disbursed and Notification sent to Applicant /Institutes</td><td>HQ</td></tr>
+        <tr><td>11</td><td>Initiate Payment</td><td>Applicant eligible for subsequent Payment (Applicant)</td><td>APPLICANT</td></tr>
+        
+      </tbody>
+    </table>
+  </main>
+
+</body>
+</html>

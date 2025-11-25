@@ -1,0 +1,27 @@
+
+h1{
+    
+    background-color: rgb(238, 52, 6);
+    color: black;
+}
+p{
+    background-color: rgb(159, 204, 244);
+    color: chocolate;
+}
+#article1{
+    background-color: blueviolet;
+}
+
+.paraClass{
+    background-color: chartreuse;
+    background-color: aqua;
+    /* proof of that css works line wise */
+}
+
+p,article{
+    width: 600px;
+}
+
+h1.paraClass{
+    text-align: center;
+}

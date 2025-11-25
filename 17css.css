@@ -1,0 +1,38 @@
+.container{
+    border: solid black 4px;
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: row;
+    width: 450px;
+    padding: 2px;
+    margin: 10px;
+}
+#boxleft{
+    background-color: blue;
+    border: solid blueviolet 1px;
+    width: 47%;
+    margin: 3px;
+    padding: 2px;
+    display: flex;
+    flex-direction: column;
+}
+
+#boxright{
+     background-color: rgb(139, 146, 0);
+    border: solid rgb(90, 12, 163) 1px;
+    width: 47%;
+    margin: 3px;
+    padding: 2px;
+
+}
+p{
+    border: solid violet 1px;
+}
+img{
+    width: 170px;
+}
+@media(max-width:640px){
+    .container{
+        flex-direction: column;
+    }
+}

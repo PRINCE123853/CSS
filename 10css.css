@@ -1,0 +1,32 @@
+/* the great colapse */
+/* because overflow */
+
+.box{
+    border: solid black 3px;
+    overflow: auto; 
+    /* auto karne se automatically apne apna structure perfect gain kar leta hai */
+
+    /* NOTE = "I HAVE NO TIME TO THINK" QUESTION RISE THAT WHY NOT THIS PRONLEM WHEN WE ARE APPLYING NORMAL WHEN THINO DABBA IN 3 LINE VERTICALLY */
+}
+.item{
+    height: 200px;
+    width: 300px;
+    margin: 2px;
+    background-color: aqua;
+    border: solid black 2px;
+    float: left;
+}
+
+#item1{
+    float: right;
+}
+#item2{
+    float: right;
+}
+#item3{
+    float: right;
+
+}
+
+/* *remember that maximum use this for image (i not tried for text) float bagera maxi photos ke liye use kiya jata hai */
+/* finally said that yess you can use this for text but mostly prefer to image */

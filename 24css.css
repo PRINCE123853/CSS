@@ -1,0 +1,30 @@
+/* grid > auto-fit >minmax>tamplet>area */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    padding: 4rem;
+    display: grid;
+    gap: 1rem;
+    background-color: rgba(60, 34, 34, 0.786);
+    /* grid-template-columns: repeat(4, 1fr); */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 500px));
+    /*here min and maxi value of width*/
+}
+
+.item {
+    padding: 1rem;
+    border: solid black 5px;
+    background-color: blue;
+}

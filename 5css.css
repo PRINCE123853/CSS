@@ -1,0 +1,100 @@
+/* css display properties */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* if we are applying border box the height width will be fix . then if you are doing padding or margin * then text will sring or srick but not chang the height and width padding and margin takes space under THE BOX dont go outside so why the reason > effect on text will happens */
+}
+
+
+/* block level element */
+div {
+    background-color: #00ffff;
+    color: chocolate;
+    border: red solid 5px;
+    border-radius: 10px;
+    margin-top: 5px;
+    width: 400px;
+    font-size: x-large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 1000;
+    font-style: italic;
+    text-align: center;
+    margin-left: 600px;
+    padding: 10px;
+
+    /* if you want to use block as a inline */
+    /* display: inline; */
+}
+
+#para1 {
+    background-color: azure;
+    border: dashed rgb(20, 133, 97) 3px;
+    border-radius: 5px;
+    width: 800px;
+    height: 100px;
+    text-align: center;
+    margin: 20px;
+    margin-left: 300px;
+
+
+}
+
+.para2 {
+    background-color: burlywood;
+    color: blue;
+    width: 200px;
+    height: 300px;
+    text-align: center;
+    border: solid black 3px;
+    margin: 2px;
+    padding: 2px;
+    /* because in this case universal says that box sizing so just we are fixing the margin and padding inside dont get out from the acutal length and wedth */
+    margin-left: 200px;
+}
+
+
+/* inline element */
+span {
+    border: dotted rgb(165, 165, 83) 3px;
+    background-color: #00ffff4d;
+    color: rgb(255, 0, 153);
+
+    /*not working why?*/
+    width: 210px;
+    height: 100px;
+    margin-top: 50px;
+
+
+    /* these are working */
+    margin-left: 500px;
+    padding: 2px;
+
+    /* if you want to use as a block element  */
+    display: block;
+}
+
+
+
+
+#a{
+    border: dotted rgb(165, 165, 83) 3px;
+    background-color: #00ffff4d;
+    color: rgb(255, 0, 153);
+
+    /*not working why?*/
+    width: 220px;
+    height: 100px;
+    margin-top: 50px;
+
+
+    /* these are working */
+    margin-left: 500px;
+    padding: 2px;
+
+    
+    /* if you want to use as a block as well as inline(means they comes in a line, but everythig works as block ) element  */
+    display: inline-block;
+}

@@ -1,0 +1,17 @@
+
+
+        h1 {
+           font-size: smaller;
+           text-align: center;
+            color: brown;
+            background-color: bisque;
+        }
+
+        p {
+            color: rgb(111, 0, 255);
+            background-color: rgb(224, 215, 235);
+        }
+footer{
+    background-color: yellow ;
+    color: rgb(1, 6, 6);
+}

@@ -1,0 +1,104 @@
+/* border study and box model study(4 part in this model "ener content < padding< border < margin outer */
+* {
+    /* this is called universal selector */
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background-color: hsl(0, 88%, 41%);
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 40px;
+    font-weight: 900;
+    font-style: italic;
+
+
+    /* for rectangular border */
+
+    border-style: solid;
+    /* border-width:5px ; */
+    /* border-color: rgb(21, 0, 128); */
+    /* border: solid rgb(12, 24, 24) 5px  ; */
+
+
+    /* for circular border */
+
+    border-radius: 10px;
+    /* border-top-left-radius: 10px; */
+    /* border-bottom: solid black 10px; */
+
+}
+
+.firstpara {
+    background-color: rgba(76, 204, 41, 0.773);
+    color: rgb(7, 73, 178);
+    border-style: solid;
+    border-radius: 10px;
+    width: 400px;
+
+    padding: 50px;
+    margin: 150px;
+    /*ye karne se charo taraph 150px ka margin add ho jayega basicall space */
+    margin-left: 800px;
+}
+
+
+
+
+.secondpara {
+    background-color: rgb(185, 5, 155);
+    color: aqua;
+    border-style: solid;
+    border-radius: 10px;
+    width: 400px;
+    height: 200px;
+
+
+    /* padding-left:50px;
+     padding-right:25px;
+     padding-top: 10px;
+     padding-bottom: 15; */
+
+    /* padding: 10px 15px 20px 25px ; */
+    padding: 10px 15px;
+
+    margin: 100px;
+   margin-top: 10px;
+}
+
+#thirdpara {
+    background-color: rgba(0, 0, 255, 0.725);
+    color: blanchedalmond;
+    border-style: solid;
+    border-radius: 10px;
+    width: 400px;
+    padding: 50px;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    margin-left: 900px;
+    margin-right: 5px;
+}
+
+
+/* why this happens you know already */
+/*
+span{
+    background-color: rgb(75, 138, 11);
+     border-style: solid;
+     border-radius: 10px;
+    width: 200px;
+    height: 100px;
+}
+div{
+     background-color: rgb(75, 138, 11);
+     border-style: solid;
+     border-radius: 10px;
+    width: 200px;
+    height: 100px;
+} */
+footer {
+    background-color: chartreuse;
+    color: black;
+    font-size: 30px;
+}

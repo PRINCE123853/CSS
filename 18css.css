@@ -1,0 +1,54 @@
+/* DIFFFERENT TYPES OF SHADOW */
+/* COSTUM VARIABLE */
+
+/* if you define in root you can useanywhere in the code otyherise you can use in particular text */
+/* :root{
+     --primary-color:rgb(14, 8, 8);
+    --costum-width:330px;
+    --costom-height:400px;
+
+} */
+
+.container{
+    background-color: aqua;
+    height:650px ;
+    border: solid black 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    /* scostum variable not much important*/
+    --primary-color:rgb(14, 8, 8);
+    --costum-width:330px;
+    --costom-height:400px;
+
+
+background-color: rgb(240, 0, 68);
+width: var(--costum-width);
+height: var(--costom-height) ;
+border: solid var(--primary-color) 2px;/*you can use a seperate variable (not much impportant*/
+box-shadow: -10px 15px rgb(12, 1, 1) ;
+/* box-shadow: 100px 100px 10px brown */
+
+/*jitna jayada blur ka size hoga color utna lite hota chala jayega*/
+/*box-shadow: 10px 10px 50px brown;*/ 
+/*spred radius means kitna dur tak bloor karna hai*/
+/* box-shadow: 10px 15px 5px 20px brown; */
+
+
+/* just write inset for inner */
+/* box-shadow: inset 5px 5px 5px 6px ;*/
+
+/* multiple shadow */
+/* box-shadow: 10px 10px red , 15px 15px rgb(9, 62, 220); */
+
+
+/* text shadow */
+#head1{
+    /* you can write this with different way like box shadow */
+    text-shadow: 10px 10px 1px white, 20px 20px 2px rgb(249, 6, 196);
+
+}
+
+}

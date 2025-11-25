@@ -1,0 +1,123 @@
+/* animation in csss */
+/* because shifting one to anothor style */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    background-color: chartreuse;
+    border: solid black 5px;
+}
+
+
+.box {
+     width: 350px;
+    height: 80px;
+    background-color: rgb(23, 231, 227);
+    border: solid blue 3px;
+    border-radius: 10px;
+    margin: 10px;
+    position: relative;
+    /* animation-name: rightMovement;
+    animation-duration: 5s; */
+
+    /* animation-iteration-count: 1; */
+
+    /* animation-delay: 2s; */
+
+
+    /* animation-timing-function: linear; */
+    /* animation-timing-function: ease; */
+    /* animation-timing-function: ease-in; */
+    /* animation-timing-function: ease-out; */
+    /* animation-timing-function: ease-in-out; */
+    /* animation-timing-function: cubic-bezier(1, 0, 0, 1); */
+
+
+    /* kidhar ki oor move karana hai */
+    /* animation-direction: alternate; */
+    /* animation-direction: reverse; */
+    /* animation-direction: alternate-reverse; */
+
+
+    /* kaha par final rokna hai */
+    /* animation-fill-mode: forwards;
+    animation-fill-mode: backwards;    */
+
+    /* in one line */
+  animation: 5s linear 1s infinite alternate none running rightMovement;
+}
+
+@keyframes rightMovement {
+    from {
+        top: 0;
+        left: 0;
+    }
+
+    to {
+        top: 800;
+        left: 1350px;
+    }
+}
+
+#box2 {
+    width: 350px;
+    height: 80px;
+    background-color: rgb(23, 231, 227);
+    border: solid blue 3px;
+    border-radius: 10px;
+    margin: 10px;
+    position: relative;
+    animation: 5s linear 1s infinite alternate none running leftMovement;
+}
+
+@keyframes leftMovement {
+    from {
+        top: 650px;
+        left: 1350px;
+    }
+
+    to {
+        top: 630px;
+        left: 0;
+    }
+}
+
+#circle{
+      width: 100px;
+    height: 100px;
+    background-color: rgb(10, 8, 118);
+    border: solid rgb(186, 192, 18) 3px;
+    border-radius: 50px;
+    margin: 10px;
+    position: relative;
+    left: 675px;
+    top: 200px;
+    animation: 10s ease-in-out 0s infinite alternate-reverse none running circleMovement;
+}
+
+@keyframes circleMovement {
+  0%{
+top: 1%;
+left: 5%;
+  }
+  30%{
+top: 5%;
+left: 90%;
+  }
+  60%{
+top: 70%;
+left: 10%;
+  }
+  100%{
+top: 75%;
+left: 90%;
+  }
+}
+
+
+

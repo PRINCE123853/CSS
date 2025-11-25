@@ -1,0 +1,8 @@
+/* overflow */
+.container{
+    border: solid black 3px;
+    width: 500px;
+    height: 600px;
+  overflow: scroll;  /*here you have to many option loke scroll hoide etc you can explore*/
+
+}

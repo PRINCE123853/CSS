@@ -1,0 +1,58 @@
+/* *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+} */
+body{
+    width: 100%;
+    height: 100%;
+}
+.container{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(176, 81, 81);
+    border: solid red 3px;
+    display: grid;
+    gap: 0.4rem;
+   grid-template-columns: repeat(3,1fr);
+   grid-template-rows: repeat(4,1fr);
+   padding: 4rem;/*yaha container par lagayenge tab uske andar ka content(box)par effect parega*/
+   
+
+   /* ye sara sell ke andar ho rha hai */
+   /* justify-items: end; */
+   /* justify-items: center; */
+   /* justify-items: stretch; */
+
+
+   /* align-items: end;
+   /* align-items: start;  */
+   /* align-items: center; */
+   /* align-items: stretch; */
+
+   /* short */
+   place-items: center;
+}
+.item{
+    height: 50px;
+    width: 100px;
+    background-color: aqua;
+    border: solid rgb(205, 180, 180) 5px;
+
+
+    /* ye sab sell ka andar ho raha hai isiliye side me jagah chhorta hai you check from inspect */
+    /* item ko idhar udhar ghumane ke liye  */
+    /* justify-self: end; */
+    /* justify-seff: start; */
+   /* justify-self: center; */
+
+   /* this not work because you alr4eady fix the size above(in item) . if you want to see the effect just coment that */
+   /* justify-self: stretch; */
+
+
+   /* if you want to in y axis then use( align:self )*/
+
+
+   /*  ye vertical and horizontal dono me sath kaam karta hai*/
+   /* place-self: center; */
+}

@@ -1,0 +1,52 @@
+/* transform in css */
+/* 2D transform */
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    /* background-color: aqua; */
+}
+
+.box {
+    width: 400px;
+    height: 400px;
+    background-color: chartreuse;
+    border: solid black 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* what is meaning of auto margin */
+    /* margin: auto; */
+
+    /* we are giving the angle , apply on which element etc (transform all) , make different figure from transform */
+    transform: all;
+
+    /* and givibg the speed atc from transition */
+    transition: all 3s 1s linear;
+}
+
+.box:hover {
+    /* transform: rotate(360deg); */
+
+    /* double of size */
+    /* transform: scale(2);
+    transform:scale(0.5); */
+
+    /* transform: skew(-45deg); */
+
+/* movement (in transform) */
+    /* transform: translate(-500px); */
+    transform: translate(500px);
+
+    transform: translate(500px,500px);/*this is basically x and y coordinates*/
+
+
+}
+
+p {
+    font-size: 36px;
+}
